@@ -1,6 +1,6 @@
-# EcommerceManagementSystem
-Console-based E-Commerce Management System using Core Java
 # 🛒 E-Commerce Management System
+Console-based E-Commerce Management System using Core Java
+
 
 Hi! This is a simple console-based **E-Commerce Management System** that I built using **Core Java**. I created this mini project to practice Object-Oriented Programming (OOP) and Java Collections by building a real-world application from scratch.
 
